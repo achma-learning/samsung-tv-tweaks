@@ -41,7 +41,7 @@ If you share your own findings, leave out: serial number, DUID, MAC address, IP 
 
 Corrections and results from other models are welcome: open an issue or a pull request.
 
-These notes are shared under [CC BY-SA 4.0](LICENSE). You can copy, change and share them, if you give credit and keep the same licence.
+Free to do what you want with these notes, but there are no guarantees ([Unlicense](LICENSE)).
 The projects linked here have their own licences.
 
 ## Disclaimer
