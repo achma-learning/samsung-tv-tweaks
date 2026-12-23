@@ -1,0 +1,12 @@
+{
+  "place": "Paris",
+  "latitude": 48.857,
+  "longitude": 2.352,
+  "timezone": "Europe/Paris",
+  "channels": [
+    { "key": "nasa", "name": "NASA", "list": "UULFLA_DiR1FfKNvjuUpBHmylQ", "video": "blvm-NcYuoA" },
+    { "key": "goddard", "name": "NASA Goddard", "list": "UULFAY-SMFNfynqz1bdoaV8BeQ", "video": "6vhZ5zIcEKU" },
+    { "key": "jpl", "name": "NASA JPL", "list": "UULFryGec9PdUCLjpJW2mgCuLw", "video": "PEar9X3NBNM" }
+  ],
+  "websites": []
+}

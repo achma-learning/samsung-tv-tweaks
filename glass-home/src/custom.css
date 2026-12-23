@@ -1,0 +1,52 @@
+@font-face { font-family: "Inter"; src: url("../fonts/inter.woff2") format("woff2"); font-weight: 500 800; }
+:root { --font: "Inter", "SamsungOneUI", "SamsungOne", "TizenSans", "Segoe UI", Arial, sans-serif; --panel: rgba(10, 14, 20, 0.62); }
+#brand { display: none; }
+/* clock */
+#clock { top: 40px; right: 64px; }
+#time { font-size: 116px; font-weight: 700; }
+#date { margin-top: 10px; font-size: 40px; font-weight: 600; color: #fff; }
+/* weather: one dark panel */
+#weather, #calendar { background: var(--panel); border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 32px; box-sizing: border-box; text-shadow: none; }
+#weather { margin-top: 20px; width: 930px; padding: 22px 28px 16px; align-items: stretch; }
+#wx-now { padding: 0 14px; }
+#wx-now-icon { width: 128px; height: 128px; }
+#wx-now-temp { font-size: 116px; font-weight: 800; letter-spacing: -0.04em; margin-left: 22px !important; }
+#wx-now-text { flex: 1; margin-left: 24px !important; text-align: right; color: #fff; white-space: normal; }
+.wx-cond { font-size: 44px; font-weight: 700; line-height: 1.1; }
+.wx-range { margin-top: 12px; font-size: 34px; font-weight: 600; color: rgba(255, 255, 255, 0.85); white-space: nowrap; }
+#wx-week, html.lite #wx-week { margin-top: 16px; padding: 18px 0 0; background: none; border: 0; border-top: 2px solid rgba(255, 255, 255, 0.16); border-radius: 0; -webkit-backdrop-filter: none; backdrop-filter: none; }
+.wx-day { width: auto; flex: 1; }
+.wx-dname { font-size: 33px; font-weight: 700; color: #fff; text-transform: capitalize; }
+.wx-day .wx-icon { width: 96px; height: 96px; margin: 2px 0; }
+.wx-hi { font-size: 44px; font-weight: 800; }
+.wx-lo { margin-top: 8px; font-size: 34px; font-weight: 600; color: rgba(255, 255, 255, 0.75); }
+.wx-rain { height: 28px; margin-top: 8px; font-size: 27px; font-weight: 700; }
+#wx-foot { margin-top: 8px; padding: 0 14px; font-size: 19px; color: rgba(255, 255, 255, 0.6); }
+/* calendar */
+#calendar { position: absolute; top: 48px; left: 64px; width: 640px; padding: 26px 26px 20px; transition: opacity 0.3s ease; }
+.cal-title { font-size: 44px; font-weight: 800; line-height: 1; text-align: center; margin-bottom: 18px; }
+.cal-grid { display: flex; flex-wrap: wrap; }
+.cal-head, .cal-day { width: 14.28%; height: 62px; line-height: 62px; text-align: center; font-size: 34px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.cal-head { font-size: 28px; color: rgba(255, 255, 255, 0.7); }
+.cal-day.weekend { color: rgba(255, 255, 255, 0.72); }
+.cal-day.today { background: #fff; color: #0b0f14; font-weight: 800; border-radius: 18px; }
+/* dock a little lower, to leave room */
+#dock { bottom: 92px; }
+#label { bottom: 40px; font-size: 32px; font-weight: 700; }
+/* documentaries */
+#docs { position: absolute; top: 0; left: 0; width: 1920px; height: 1080px; padding: 44px 88px 0; box-sizing: border-box; background: rgba(8, 11, 16, 0.94); z-index: 8; opacity: 0; visibility: hidden; transition: opacity 0.2s ease; }
+#docs.open { opacity: 1; visibility: visible; }
+.docs-title { font-size: 54px; font-weight: 800; line-height: 1; margin-bottom: 28px; }
+.docs-grid { display: flex; flex-wrap: wrap; margin: 0 -16px; }
+.doc { width: 560px; height: 434px; margin: 0 14px 28px; border-radius: 26px; overflow: hidden; background: #1a212b; transition: transform 0.2s ease; }
+.doc.focused { transform: scale(1.035); box-shadow: 0 0 0 6px #fff, 0 24px 60px rgba(0, 0, 0, 0.6); background: #263140; }
+.doc-pic { position: relative; height: 262px; background: #0d1218; overflow: hidden; }
+.doc-thumb { width: 100%; height: 100%; object-fit: cover; display: block; }
+.doc-date { position: absolute; right: 14px; bottom: 14px; padding: 7px 14px; border-radius: 12px; background: rgba(0, 0, 0, 0.78); font-size: 24px; font-weight: 700; }
+.doc-date:empty { display: none; }
+.doc-row { display: flex; padding: 20px 20px 0; }
+.doc-logo { width: 84px; height: 84px; border-radius: 50%; margin-right: 18px; flex: none; }
+.doc-text { flex: 1; min-width: 0; }
+.doc-name { font-size: 32px; font-weight: 800; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.doc-title { margin-top: 8px; font-size: 26px; font-weight: 600; line-height: 1.4; max-height: 73px; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; color: rgba(255, 255, 255, 0.85); }
+html.ambient #calendar, html.ambient #docs { opacity: 0; transition: opacity 1.2s ease; }
