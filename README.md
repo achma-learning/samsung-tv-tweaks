@@ -3,6 +3,11 @@
 Notes on turning Samsung TVs into simple tools: fewer ads, less tracking, fewer apps.
 Everything here comes from hands-on tests on two TVs (December 2026), plus public sources where stated.
 
+![Our simplified home screen](glass-home/screenshots/home.jpg)
+
+- **[glass-home/](glass-home/)**: the home screen app above, with its source and screenshots (Tizen only)
+- **[docs/workflow.md](docs/workflow.md)**: how we did it, step by step
+
 ## First: which system does your TV have?
 
 This decides everything. Guides for Android TV (ADB) or LG (webOS) do **not** work on Samsung.
@@ -42,7 +47,8 @@ If you share your own findings, leave out: serial number, DUID, MAC address, IP 
 Corrections and results from other models are welcome: open an issue or a pull request.
 
 Free to do what you want with these notes, but there are no guarantees ([Unlicense](LICENSE)).
-The projects linked here have their own licences.
+The `glass-home/` folder includes other people's work under its own licences: see [its README](glass-home/README.md#licences).
+The projects linked here also have their own licences.
 
 ## Disclaimer
 
