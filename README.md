@@ -21,6 +21,8 @@ This decides everything. Guides for Android TV (ADB) or LG (webOS) do **not** wo
 | TQ55Q68DAUXXC | 55" QLED, 2024 | Tizen 8.0 | [docs/tizen-q68d.md](docs/tizen-q68d.md) |
 | UE32J4500 (UE32J4500AW) | 32" LED, 2015 | Very likely Orsay | [docs/orsay-j4500.md](docs/orsay-j4500.md) |
 
+**Not everything here is certain.** Open questions are listed in [docs/to-confirm.md](docs/to-confirm.md).
+
 ## Works on any Samsung TV
 
 1. Turn off ACR (viewing information services) and interest-based ads, if your TV has these settings.
@@ -34,6 +36,13 @@ Avoid **Reset Smart Hub**: it removes accounts and apps, and an old TV may not g
 ## Privacy
 
 If you share your own findings, leave out: serial number, DUID, MAC address, IP addresses, Wi-Fi name, account emails and certificates. The model number and firmware version are enough.
+
+## Contributing and licence
+
+Corrections and results from other models are welcome: open an issue or a pull request.
+
+These notes are shared under [CC BY-SA 4.0](LICENSE). You can copy, change and share them, if you give credit and keep the same licence.
+The projects linked here have their own licences.
 
 ## Disclaimer
 
